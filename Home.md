@@ -3,7 +3,7 @@ You will find here all informations to build and use PW-Stick.
 
 # Build
 * Key version
-* [Desktop version](build_desktop.md)
+* [Desktop version](Desktop_version/build_desktop)
 
 # Use
 * General instructions
