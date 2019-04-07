@@ -36,3 +36,5 @@ I've made a [dedicated page](flash_desktop) for this step.
 # Pictures
 ![Inside 1](Desktop_version/Pictures/pw-desktop-inside-1.JPG)
 ![Inside 1](Desktop_version/Pictures/pw-desktop-inside-2.JPG)
+
+*Note: LEDs are fixed with hot glue*
