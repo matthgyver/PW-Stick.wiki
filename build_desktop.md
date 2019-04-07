@@ -34,5 +34,5 @@ Just wire it on Aruino pins 9 & 10.
 I've made a [dedicated page](flash_desktop) for this step.
 
 # Pictures
-![Inside 1](Pictures/pw-desktop-inside-1.JPG)
-![Inside 1](Pictures/pw-desktop-inside-2.JPG)
+![Inside 1](Desktop_version/Pictures/pw-desktop-inside-1.JPG)
+![Inside 1](Desktop_version/Pictures/pw-desktop-inside-2.JPG)
