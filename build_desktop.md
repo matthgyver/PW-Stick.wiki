@@ -30,6 +30,9 @@ You'll find all STL file in the ``Desktop_version/3D_model`` folder in the repo.
 ### Piezo buzzer
 Just wire it on Aruino pins 9 & 10.
 
+# Flash code
+I've made a [dedicated page](flash_desktop.md) for this step.
+
 # Pictures
-![Inside 1](Pictures/pw-desktop-inside-1.JPG)
-![Inside 1](Pictures/pw-desktop-inside-2.JPG)
+![Inside 1](Desktop_version/Pictures/pw-desktop-inside-1.JPG)
+![Inside 1](Desktop_version/Pictures/pw-desktop-inside-2.JPG)
