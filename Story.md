@@ -6,4 +6,4 @@ There is the first prototype made by Seeers :
 * 8 mini tactile switches
 
 
-![Prototype](../PW-Stick/Key_Version/Pictures/prototype2.jpg)
+![Prototype](Key_Version/Pictures/prototype2.jpg)
