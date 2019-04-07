@@ -2,7 +2,7 @@
 You will find here all informations to build and use PW-Stick.
 
 # Build
-* Key version
+* [Key version](build_key)
 * [Desktop version](build_desktop)
 
 # Use
