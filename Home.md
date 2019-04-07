@@ -7,4 +7,7 @@ You will find here all informations to build and use PW-Stick.
 
 # Use
 * General instructions
-* Keepass plugin
+* [Keepass plugin](keepass_plugin)
+
+# Other
+* [Prototype](Story)
