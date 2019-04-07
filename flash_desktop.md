@@ -51,7 +51,7 @@ rm -f toneAC_v1.4.zip
 
 # Install custom keyboard files
 This is an example for my french keyboard :
-  * Download the library
+  * Download [the library](https://github.com/matthgyver/Arduino-Keyboard-FR)
   ````
   git clone git@github.com:matthgyver/Arduino-Keyboard-FR.git
   ````
