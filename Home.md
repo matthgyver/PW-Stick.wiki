@@ -6,7 +6,7 @@ You will find here all informations to build and use PW-Stick.
 * [Desktop version](build_desktop)
 
 # Use
-* General instructions
+* [General instructions](general_instructions)
 * [Keepass plugin](keepass_plugin)
 
 # Other
